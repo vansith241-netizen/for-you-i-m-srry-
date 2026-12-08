@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color:aqua;
+}
+
+h2 {
+    text-align: center;
+    font-size: 3em;
+    color:violet;
+    margin: 15px 0;
+}
+btn-group {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+button {
+    position:absolute;
+    width: 150px;
+    height: inherit;
+    color:aliceblue;
+    font-size: 1.2em;
+    background-color:fuchsia;
+    border: transparent;
+    border-radius: 30px;
+
+}
+button:nth-child(1) {
+    margin-left: 75px;
+    background-color: green;
+
+}
+button:nth-child(2) {
+    margin-left: 300px;
+    background-color: red;
+}
+img {
+    display: block;
+    margin:  auto;
+}
